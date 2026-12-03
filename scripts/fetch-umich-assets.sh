@@ -27,5 +27,5 @@ p.write_text(s, encoding="utf-8")
 PY
 
 echo
-echo "Done. The migrated site now uses a local copy of photo.jpg. The updated CV already bundled as files/cv.pdf is preserved."
+echo "Done. The migrated site now uses a local copy of photo.jpg. The updated CV already bundled as files/cv_en.pdf is preserved."
 echo "Original UM HTML has also been saved in archive/umich-original/."
